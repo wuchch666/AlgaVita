@@ -28,4 +28,3 @@ Run `python -m http.server 8000` from this folder and open `http://localhost:800
 - AOS yield, final AlgaVita formulation, crop efficacy, and complete biosafety validation remain future work.
 - The second-generation hardware is a 3D design, not a completed physical prototype.
 - The 48-hour hardware workflow is a proposed design workflow. The integrated biomass-reduction experiment was conducted over 14 days in a 20-L vessel.
-- The original hardware workflow lists 37°C in Step 3 and 35°C in Steps 4–5. Confirm the intended setpoint before final publication.
