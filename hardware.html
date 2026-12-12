@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173f35">
+<meta name="description" content="Hardware overview, first-generation prototype, feedback, second-generation design, operating workflow, and materials and costs.">
+<title>Hardware | AlgaVita</title>
+<link rel="icon" href="assets/images/leaf-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><img src="assets/images/leaf-mark.svg" alt=""><span>AlgaVita</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a><a class="" href="description.html">Description</a><a class="active" href="hardware.html">Hardware</a><a class="" href="results.html">Results</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="page-hero">
+  <div class="container page-hero-grid">
+    <div><span class="eyebrow">Hardware</span><h1>An integrated seaweed processing system</h1><p class="lead">From the first-generation prototype to the second-generation 3D design, our hardware work focuses on practical biomass processing.</p></div>
+  </div>
+</section><div class="page-nav"><div class="container page-nav-inner"><a href="#overview">Overview</a><a href="#first-gen">First-generation design</a><a href="#feedback">Feedback</a><a href="#second-gen">Second-generation design</a><a href="#crusher">Crushing machine</a><a href="#fermentation">Fermentation tank</a><a href="#conveyor">Conveyor belt</a><a href="#dosing">Powder dosing</a><a href="#noise">Noise reduction</a><a href="#workflow">Operating workflow</a><a href="#costs">Materials and costs</a></div></div>
+<div class="content">
+  <section class="doc-section" id="overview">
+    <div class="container">
+      <span class="section-kicker">01 · Overview</span>
+      <h2 class="section-title">Hardware overview</h2>
+      <div class="section-copy">
+        <p>Our project aims to efficiently produce alginate oligosaccharides (AOS) through the enzymatic degradation of brown algal biomass. However, practical application of this technology requires suitable hardware.</p>
+        <p>Through user interviews, we learned that existing fermentation equipment is often complex to operate and expensive. Therefore, we decided to develop an affordable and user-friendly brown seaweed processing system.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="first-gen">
+    <div class="container">
+      <span class="section-kicker">02 · First-generation design</span>
+      <div class="group-label">Part I · First-generation design</div>
+      <h2 class="section-title">First-generation design</h2>
+      <div class="section-copy">
+        <h3>Crushing and fermentation unit</h3>
+        <p>Following our preliminary research, we developed our first-generation hardware prototype. The system consisted of three main components: a seaweed crushing machine, a fermentation tank, and an Arduino-based temperature monitoring system, designed for seaweed pretreatment, microbial fermentation, and temperature monitoring, respectively.</p>
+        <p>For seaweed pretreatment, we adopted the working principle of a conventional meat grinder. Mechanical blades inside the machine cut washed seaweed into smaller fragments, making it easier to process during subsequent enzymatic degradation.</p>
+        <p>For fermentation, a conventional fermentation tank was used as the reaction vessel. Engineered bacteria were added to the tank beforehand, followed by the crushed seaweed. Mixing helped bring the seaweed into contact with the engineered bacterial system. L-arabinose was added according to the experimental requirements to induce the expression of the SRRz cell-lysis system.</p>
+      </div>
+      <figure class="doc-visual full"><img src="assets/images/first-generation-design.jpg" alt="First-generation prototype schematic"><figcaption>First-generation seaweed crushing and fermentation prototype</figcaption></figure>
+      <figure class="doc-visual full"><img src="assets/images/prototype-testing.png" alt="First-generation prototype testing photographs"><figcaption>First-generation prototype testing</figcaption></figure>
+      <div class="doc-row" style="margin-top:24px">
+        <div class="section-copy">
+          <h3>Temperature monitoring module</h3>
+          <p>In addition, we developed a temperature monitoring module using an Arduino Uno board, a temperature sensor, and LED indicators. The module continuously monitored the fermentation temperature and provided visual alerts when the temperature exceeded preset thresholds, allowing users to monitor changes in the fermentation environment.</p>
+        </div>
+        <figure class="doc-visual"><img src="assets/images/arduino-temperature-module.png" alt="Arduino temperature monitoring module"><figcaption>Arduino-based temperature monitoring module</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="feedback">
+    <div class="container">
+      <span class="section-kicker">03 · Feedback of the first generation</span>
+      <h2 class="section-title">Feedback of the first generation</h2>
+      <div class="section-copy">
+        <p>After completing the first-generation prototype, we conducted user research and collected feedback to identify areas for improvement:</p>
+        <ul class="plain-list">
+          <li>The noise and energy consumption generated by machines was too large.</li>
+          <li>Inconvenient operation, including the need to move components by hand.</li>
+          <li>Low efficiency due to a non-automated production process.</li>
+          <li>Low consistency of results, as manual production made control variables more difficult to manage.</li>
+        </ul>
+        <p>These findings helped us identify the limitations of the first-generation prototype and provided clear directions for further improvement. Based on this feedback, we decided to redesign the original system.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="second-gen">
+    <div class="container">
+      <span class="section-kicker">04 · Second-generation design</span>
+      <div class="group-label">Part II · Second-generation design</div>
+      <h2 class="section-title">Second-generation design</h2>
+      <div class="section-copy">
+        <p>Based on the feedback from the first-generation prototype, we redesigned the hardware system using 3D modeling software. The second-generation design integrates seaweed crushing, fermentation, mixing, temperature control, and precision powder dosing. A conveyor belt connects different processing stations to reduce manual handling and simplify the workflow.</p>
+      </div>
+      <figure class="doc-visual full"><img src="assets/images/second-generation-design.jpg" alt="Second-generation hardware design with numbered components"><figcaption>Second-generation integrated hardware design</figcaption></figure>
+    </div>
+  </section>
+
+  
+<section class="doc-section" id="crusher">
+    <div class="container">
+      <span class="section-kicker">05 · Crushing machine</span>
+      <h2 class="section-title">Crushing machine</h2>
+      <div class="section-copy">
+        <p>The crusher (3) breaks seaweed into small fragments using a spiral cutting assembly (4), which consists of a spiral blade and a cutting blade.</p>
+        <p>As seaweed enters the machine through the feeding funnel (1), the spiral blade pushes it toward the rotating cutting blade. The crushed seaweed is then transferred into the insulated fermentation tank (6) through an extension tube. The operation of the crusher is controlled by a switch (2).</p>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="doc-section" id="fermentation">
+    <div class="container">
+      <span class="section-kicker">06 · Fermentation tank</span>
+      <h2 class="section-title">Fermentation tank</h2>
+      <div class="section-copy">
+        <p>The insulated fermentation tank (6) integrates the functions of a blender (8) and a temperature control panel (7). A removable tank lid (5) allows convenient access for material addition and cleaning.</p>
+      </div>
+      <div class="subsection">
+        <h3>Blender (8)</h3>
+        <p class="section-copy">Located inside the fermentation tank, the blender is powered by a bottom-mounted battery. It consists of a central shaft connected to two mixing arms, allowing continuous mixing of the tank contents.</p>
+      </div>
+      <div class="subsection">
+        <h3>Temperature control panel (7)</h3>
+        <p class="section-copy">A built-in heating coil at the base of the tank and an internal temperature sensor are connected to an external control panel. Users can monitor the internal temperature in real time, adjust the target temperature, and set temperature alarm thresholds.</p>
+      </div>
+          </div>
+  </section>
+
+  <section class="doc-section" id="conveyor">
+    <div class="container">
+      <span class="section-kicker">07 · Conveyor belt</span>
+      <h2 class="section-title">Conveyor belt</h2>
+      <div class="section-copy">
+        <p>To reduce manual handling, a conveyor belt connects the two processing stations. After crushing, the fermentation tank (6) containing the seaweed fragments is transported to the dosing station (11), creating a more integrated processing workflow.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="dosing">
+    <div class="container">
+      <span class="section-kicker">08 · Precision powder dosing machine</span>
+      <h2 class="section-title">Precision powder dosing machine</h2>
+      <div class="doc-row">
+        <div class="section-copy">
+          <p>The powder dosing machine is designed to dispense engineered bacterial powder and L-arabinose. It consists of an interchangeable powder container (9) and a weight sensor (10).</p>
+          <p>The container can be removed for refilling or changing the type of powder. The weight sensor determines the amount dispensed by monitoring changes in the mass of the powder, while an external control panel allows users to set the desired quantity. The proposed measurement resolution is 0.01 g.</p>
+        </div>
+              </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="noise">
+    <div class="container">
+      <span class="section-kicker">09 · Noise reduction and transmission system</span>
+      <h2 class="section-title">Noise reduction and transmission system</h2>
+      <div class="section-copy">
+        <p>To address the high operating noise and energy consumption identified in the first-generation prototype, we incorporated a sound-insulating structure into the crushing module and redesigned the gear transmission system to reduce noise and energy loss.</p>
+        <p>The design documentation states that the energy loss rate is reduced to less than 30%.</p>
+      </div>
+      <div class="note">The second-generation system shown here is a 3D design. Performance figures should be confirmed through physical prototype testing.</div>
+
+      <figure class="doc-visual full gif-figure">
+        <img src="assets/images/hardware-demo.gif" alt="Animated concept showing the crushing module, fermentation tank, and powder dosing unit">
+        <figcaption>Animated concept of the crushing, fermentation, and powder-dosing modules</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="doc-section" id="workflow">
+    <div class="container">
+      <span class="section-kicker">10 · Operating workflow</span>
+      <h2 class="section-title">Operating workflow</h2>
+      <div class="section-copy"><p>The proposed operating workflow consists of five stages:</p></div>
+      <div class="process-steps">
+        <div class="process-step"><div class="number">01</div><strong>Prepare brown algae</strong><span>Place brown algae into the smashing machine. Process until the desired consistency is achieved, then collect the debris in the fermentation tank.</span></div>
+        <div class="process-step"><div class="number">02</div><strong>Introduce E. coli</strong><span>Introduce the engineered E. coli preparations into the fermentation tank through the precision powder dosing machine.</span></div>
+        <div class="process-step"><div class="number">03</div><strong>Regulate temperature</strong><span>Maintain the fermentation tank at a controlled temperature of 37°C.</span></div>
+        <div class="process-step"><div class="number">04</div><strong>Add arabinose</strong><span>Once the designated temperature of 35°C is reached, introduce arabinose using the powder dispenser.</span></div>
+        <div class="process-step"><div class="number">05</div><strong>Incubate</strong><span>Hold the fermentation tank at 35°C for a proposed duration of 48 hours.</span></div>
+      </div>
+      <div class="note"><strong>Editorial check before publication:</strong> The original workflow lists 37°C in Step 3 and 35°C in Steps 4–5. Please confirm the intended temperature setpoint so the final hardware documentation is consistent.</div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="costs">
+    <div class="container">
+      <span class="section-kicker">11 · Materials and costs</span>
+      <h2 class="section-title">Materials and costs</h2>
+      <div class="section-copy">
+        <p>Our team conducted several experiments and tests on the hardware, identifying components that needed refinement. Based on customer research and feedback, we improved the device and developed a more integrated design. The following table summarizes the component cost estimates in the project document.</p>
+      </div>
+      <div class="data-table-wrap">
+        <table>
+          <thead><tr><th>Item</th><th>Category</th><th class="num">Unit cost (CNY)</th><th>Notes</th></tr></thead>
+          <tbody>
+            <tr><td>Funnel</td><td>Auxiliary structure</td><td class="num">0</td><td>Not separately priced</td></tr>
+            <tr><td>Support pillars &amp; spiral pipe</td><td>Auxiliary structure</td><td class="num">50</td><td>Combined estimate</td></tr>
+            <tr><td>Spiral stirring knife</td><td>Crushing &amp; mixing</td><td class="num">300</td><td>Stainless steel welded part</td></tr>
+            <tr><td>Crusher</td><td>Crushing &amp; mixing</td><td class="num">1,000</td><td>Includes motor and housing</td></tr>
+            <tr><td>Thermos flask (incl. lid)</td><td>Fermentation unit</td><td class="num">2,400</td><td>Main insulated fermentation container</td></tr>
+            <tr><td>Blender</td><td>Fermentation unit</td><td class="num">80</td><td>Internal mixing component</td></tr>
+            <tr><td>LCD display</td><td>Control system</td><td class="num">300</td><td>Small display module</td></tr>
+            <tr><td>Arduino mainboard</td><td>Control system</td><td class="num">200</td><td>Control board</td></tr>
+            <tr><td>Temperature sensor</td><td>Control system</td><td class="num">—</td><td>Price not included in source list</td></tr>
+            <tr><td>Titration vessel</td><td>Testing component</td><td class="num">25</td><td>Glass component</td></tr>
+            <tr><td>Custom mold / tooling</td><td>Manufacturing cost</td><td class="num">2,000</td><td>Special-shaped mold fabrication and other miscellaneous expenses</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="note">The listed priced components total CNY 6,355, excluding the temperature sensor, whose price was not included in the source list. The CNY 2,000 custom mold / tooling entry refers to special-shaped mold fabrication and other miscellaneous expenses.</div>
+          </div>
+  </section>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><a class="brand" href="index.html" style="color:#fff"><img src="assets/images/leaf-mark.svg" alt=""><span>AlgaVita</span></a>
+        <p style="max-width:390px;margin-top:14px">From algal bloom to fertile field.</p></div>
+      <div><h3>Explore</h3><div class="footer-links"><a href="description.html">Description</a><a href="hardware.html">Hardware</a><a href="results.html">Results</a></div></div>
+      <div><h3>Project status</h3><p>Brown seaweed biomass processing has been experimentally evaluated. AOS yield, final fertilizer formulation, crop efficacy, and complete biosafety validation remain under development.</p></div>
+    </div>
+    <div class="footer-bottom"><span>© AlgaVita · Innovation project</span><span>Research status and design concepts are identified throughout.</span></div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>

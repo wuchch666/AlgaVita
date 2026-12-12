@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173f35">
+<meta name="description" content="Program description, inspiration, AOS, AlgaVita, enzymatic system, implementation, and references.">
+<title>Description | AlgaVita</title>
+<link rel="icon" href="assets/images/leaf-mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="brand" href="index.html"><img src="assets/images/leaf-mark.svg" alt=""><span>AlgaVita</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="" href="index.html">Home</a><a class="active" href="description.html">Description</a><a class="" href="hardware.html">Hardware</a><a class="" href="results.html">Results</a>
+    </nav>
+  </div>
+</header>
+<main>
+
+<section class="page-hero">
+  <div class="container page-hero-grid">
+    <div><span class="eyebrow">Program description</span><h1>From algal biomass to agricultural value</h1><p class="lead">Our project explores marine microbial enzymes as a route to convert alginate-rich brown seaweed into alginate oligosaccharides for AlgaVita.</p></div>
+  </div>
+</section><div class="page-nav"><div class="container page-nav-inner"><a href="#inspiration">Inspiration</a><a href="#brown-algae">Why brown algae</a><a href="#aos">AOS</a><a href="#product">AlgaVita</a><a href="#limitations">Current methods</a><a href="#solution">Our solution</a><a href="#chassis">Chassis</a><a href="#system1">System 1</a><a href="#system2">System 2</a><a href="#system3">System 3</a><a href="#implementation">Implementation</a><a href="#advantages">Our advantages</a><a href="#loop">Closing the loop</a><a href="#references">References</a></div></div>
+<div class="content">
+  <section class="doc-section" id="inspiration">
+    <div class="container">
+      <span class="section-kicker">01 · Inspiration</span>
+      <div class="doc-row">
+        <div class="section-copy">
+          <h2 class="section-title">A simple observation</h2>
+          <p>Our project started with a simple observation: cleaning algae off the glass of my family's fish tank. However thoroughly I scraped, they grew back within a few days (Figure 1).</p>
+          <p>That made me ask — if algae are a nuisance in a small tank, what do they do to a whole lake? So we looked into algal blooms. Excess growth degrades water quality, depletes dissolved oxygen and disrupts aquatic ecosystems.</p>
+          <p>Worse, the harvested biomass is usually buried, incinerated or left to rot along the shore, which adds disposal costs and causes secondary pollution.</p>
+          <p>This led to our central question: instead of treating algal biomass as waste, can we turn it into a resource?</p>
+        </div>
+        <figure class="doc-visual"><img src="assets/images/algae-tank.jpg" alt="Algal growth on the glass of a fish tank"><figcaption>Figure 1. Algal growth on the glass of a fish tank</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="brown-algae">
+    <div class="container">
+      <span class="section-kicker">02 · Feedstock selection</span>
+      <div class="doc-row">
+        <div class="section-copy">
+          <h2 class="section-title">Why brown algae?</h2>
+          <p>Through further research, we found that different types of algae vary significantly in their cell wall structures and polysaccharide composition. Rather than processing mixed algal biomass, we decided to focus on brown algae, which are rich in alginate, a natural polysaccharide with considerable commercial potential.</p>
+          <p>However, the high molecular weight and viscosity of alginate limit its direct application. Alginate lyase can break down these large molecules into smaller, functional alginate oligosaccharides (AOS), which have promising applications in agriculture and other industries.</p>
+          <p>Therefore, we selected brown algae as our feedstock and aim to use enzymatic degradation to convert algal biomass into high-value products, providing a sustainable approach to seaweed utilization.</p>
+        </div>
+        <figure class="doc-visual"><img src="assets/images/alginate-to-aos.png" alt="Brown seaweed alginate and alginate oligosaccharides"><figcaption>Figure 2. Alginate and alginate oligosaccharides</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="aos">
+    <div class="container">
+      <span class="section-kicker">03 · Scientific foundation</span>
+      <h2 class="section-title">Alginate oligosaccharides (AOS)</h2>
+      <div class="section-copy">
+        <p>Alginate oligosaccharides (AOS) are functional oligosaccharides derived from alginate degradation, typically with a degree of polymerization of 2–10 (Li et al., 2020). Their biological activities are closely related to their molecular weight, M/G ratio, and molecular structure.</p>
+        <p>In agriculture, AOS can act as plant biostimulants, promoting root development and plant growth, activating plant defense responses, and enhancing tolerance to environmental stresses such as drought and salinity.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="product">
+    <div class="container">
+      <span class="section-kicker">04 · Our product</span>
+      <div class="doc-row">
+        <div class="section-copy">
+          <h2 class="section-title">AlgaVita</h2>
+          <p>Based on the agricultural potential of AOS, we are developing <strong>AlgaVita</strong>, a functional seaweed-derived biofertilizer made from discarded brown algae.</p>
+          <p>Designed as a concentrated liquid formulation, AlgaVita is intended to be diluted with water and easily integrated into existing irrigation and fertilization practices, making it suitable for farms, greenhouses, and home gardens.</p>
+          <p>What distinguishes AlgaVita is its production approach. By combining low-cost waste feedstock, dual-enzyme technology, and integrated processing equipment, we aim to make AOS-based fertilizers more affordable and accessible without requiring growers to change their existing cultivation practices.</p>
+        </div>
+        <figure class="doc-visual"><img src="assets/images/algavita-product.jpg" alt="AlgaVita seaweed-derived fertilizer product concept"><figcaption>Figure 3. AlgaVita — Product concept</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="limitations">
+    <div class="container">
+      <span class="section-kicker">05 · Existing methods</span>
+      <h2 class="section-title">Limitations of current methods</h2>
+      <div class="section-copy">
+        <p>The complex polysaccharide structure of seaweed cell walls makes alginate difficult to degrade (Jonathan et al., 2015). As a result, the production costs of AOS remain high, limiting their application in fertilizers (del Río et al., 2020).</p>
+        <p>Currently, chemical pretreatment combined with high temperatures is an efficient method for AOS production. However, this approach has several limitations, including high energy consumption and negative environmental impacts. For example, dilute acid treatment can generate solid waste accounting for up to 30% of the original seaweed biomass (Shukla et al., 2016). Moreover, subsequent neutralization with sodium hydroxide or lime may cause nutrient loss and introduce additional environmental concerns.</p>
+        <p>In contrast, microbial enzymatic degradation offers a promising alternative with the potential to reduce production costs and environmental impacts.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="solution">
+    <div class="container">
+      <span class="section-kicker">06 · Our solution</span>
+      <h2 class="section-title">Dual-strain enzymatic system</h2>
+      <div class="section-copy">
+        <p>To efficiently convert brown algal biomass into valuable products, we designed a Dual-Strain Enzymatic System consisting of two engineered bacterial strains with complementary functions in enzyme production and release.</p>
+        <ul class="plain-list">
+          <li><strong>Strain 1 (Alg6B + SRRz):</strong> Produces and releases alginate lyase to convert alginate into alginate oligosaccharides (AOS).</li>
+          <li><strong>Strain 2 (Bgls + SRRz):</strong> Produces and releases cellulase to assist in degrading structural polysaccharides, allowing alginate lyase to access and degrade alginate more easily.</li>
+        </ul>
+      </div>
+      <figure class="doc-visual full"><img src="assets/images/dual-strain-system.png" alt="Overview of the dual-strain enzymatic system"><figcaption>Figure 4. Overview of the dual-strain enzymatic system</figcaption></figure>
+      <div class="section-copy" style="margin-top:18px">
+        <p>Through dual-enzyme synergy, our system aims to improve biomass degradation and AOS production while reducing reliance on conventional chemical pretreatment. This approach offers a potentially efficient, cost-effective, and sustainable solution for converting brown algal biomass into valuable resources.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="chassis">
+    <div class="container">
+      <span class="section-kicker">07 · Chassis microorganism</span>
+      <div class="doc-row">
+        <div class="section-copy">
+          <h2 class="section-title">E. coli Rosetta</h2>
+          <p>We selected <em>Escherichia coli</em> (Rosetta) as our chassis microorganism due to its rapid growth, well-characterized genetic background, and established genetic engineering tools. These advantages make it a reliable platform for recombinant protein expression and enzyme production.</p>
+        </div>
+        <figure class="doc-visual"><img src="assets/images/ecoli-micrograph.jpg" alt="E. coli micrograph"><figcaption>Figure 5. E. coli as the chassis microorganism. Source: fangjuebio.com.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="system1">
+    <div class="container">
+      <span class="section-kicker">08 · System 1</span>
+      <div class="doc-row">
+        <div class="section-copy">
+          <h2 class="section-title">Alginate lyase</h2>
+          <p>Marine microorganisms have evolved diverse enzymes to degrade complex polysaccharides in marine environments. Inspired by this natural capability, we selected Alg6B, an alginate lyase gene derived from the marine bacterium <em>Pseudoalteromonas distincta</em>.</p>
+          <p>Expressed in <em>E. coli</em> under a T7 promoter, this enzyme breaks down alginate through β-elimination, generating shorter alginate chains that can serve as precursors for AOS.</p>
+        </div>
+        <figure class="doc-visual"><img src="assets/images/alginate-lyase-pathway.png" alt="Schematic diagram of the alginate lyase system"><figcaption>Figure 6. Schematic diagram of the alginate lyase system</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="system2">
+    <div class="container">
+      <span class="section-kicker">09 · System 2</span>
+      <div class="doc-row">
+        <div class="section-copy">
+          <h2 class="section-title">Cellulase</h2>
+          <p>Additionally, we incorporate Bgls, a cellulase enzyme produced by <em>Bacillus subtilis</em>, into our system. Bgls breaks down cellulose into smaller monomers, which can be utilized as a carbon source.</p>
+          <p>Combining these enzymatic and biodegradation systems enhances the efficiency of alginate degradation. Furthermore, Bgls improves the solubility of hydrolysis products, making their extraction and utilization more effective (Inoue et al., 2011).</p>
+        </div>
+        <figure class="doc-visual"><img src="assets/images/cellulase-pathway.png" alt="Brown algal cell wall and cellulase pathway"><figcaption>Figure 7. Schematic diagram of the cellulase system. Source: Deniaud-Bouët et al. (2017).</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="system3">
+    <div class="container">
+      <span class="section-kicker">10 · System 3</span>
+      <div class="doc-row">
+        <div class="section-copy">
+          <h2 class="section-title">Cell lysis</h2>
+          <p>Since both target enzymes are produced inside the engineered bacteria while the substrates are located outside, we incorporated the bacteriophage λ-derived SRRz cell-lysis system into both strains.</p>
+          <p>An arabinose-inducible promoter regulates its expression to enable controlled enzyme release. The SRRz system is a classical bacterial autolysis system (Li et al., 2007). Its three major proteins, S (holin), R (endolysin), and Rz (a component of the spanin system), participate in inner membrane disruption, peptidoglycan degradation, and outer membrane disruption, respectively, ultimately leading to cell lysis and the release of intracellular enzymes (Dong et al., 2024).</p>
+          <p>This design aims to reduce the need for additional cell-disruption procedures, facilitate contact between the released enzymes and brown algal biomass, and lower enzyme recovery costs. It may also reduce residual viable engineered bacteria, contributing to the biosafety of our system.</p>
+        </div>
+        <figure class="doc-visual"><img src="assets/images/srrz-lysis-system.png" alt="Arabinose-inducible SRRz cell lysis system"><figcaption>Figure 8. Schematic diagram of the ARA / SRRz system</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="implementation">
+    <div class="container">
+      <span class="section-kicker">11 · Implementation</span>
+      <h2 class="section-title">Target users</h2>
+      <div class="section-copy">
+        <p>AlgaVita primarily targets commercial farms, greenhouse growers, agricultural cooperatives, and home gardeners seeking functional agricultural fertilizers. Fertilizer manufacturers and distributors are potential commercial partners, while seaweed processors and aquaculture farms can serve as upstream feedstock suppliers.</p>
+      </div>
+
+      <div class="subsection">
+        <h3>Production system</h3>
+        <div class="section-copy">
+          <p>Our production system combines two freeze-dried engineered bacterial preparations with integrated processing hardware. The bacterial preparations are designed for convenient storage and transportation, while the equipment integrates seaweed crushing, fermentation, and enzymatic degradation.</p>
+          <p>Following downstream processing, formulation, quality control, and biosafety verification, the resulting AOS-containing products are intended to be formulated into AlgaVita.</p>
+          <p>For detailed equipment design and workflow, please refer to the <a href="hardware.html"><strong>Hardware</strong></a> section.</p>
+        </div>
+      </div>
+
+      <div class="subsection">
+        <h3>How to use</h3>
+        <div class="section-copy">
+          <p>AlgaVita is envisioned as a concentrated liquid biofertilizer that can be diluted with water and applied through existing irrigation systems or conventional watering methods. It is designed to complement regular fertilization practices without requiring additional specialized equipment.</p>
+        </div>
+        <figure class="doc-visual full"><img src="assets/images/product-application.png" alt="AlgaVita application concept"><figcaption>Figure 9. How to use AlgaVita</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="advantages">
+    <div class="container">
+      <span class="section-kicker">12 · Our advantages</span>
+      <h2 class="section-title">Our advantages</h2>
+      <div class="advantage-list">
+        <article class="advantage-item"><h3>Waste to value</h3><p>Using discarded brown algae as feedstock creates economic value from waste and offers the potential to reduce raw material costs.</p></article>
+        <article class="advantage-item"><h3>Dual-enzyme synergy</h3><p>Our complementary enzymes improve biomass degradation, providing a foundation for efficient AOS production.</p></article>
+        <article class="advantage-item"><h3>Controlled processing</h3><p>Inducible enzyme release aims to simplify enzyme recovery, reduce processing complexity, and improve biosafety.</p></article>
+        <article class="advantage-item"><h3>Accessible and affordable hardware</h3><p>Our compact, integrated hardware is designed to simplify production and reduce operating costs, making AlgaVita more affordable and accessible.</p></article>
+      </div>
+      <figure class="doc-visual full" style="margin-top:24px"><img src="assets/images/our-advantages.png" alt="AlgaVita project advantages: waste to value, dual-enzyme synergy, controlled processing, and accessible hardware"><figcaption>Figure 10. Our advantages</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="doc-section" id="loop">
+    <div class="container">
+      <span class="section-kicker">13 · Closing the loop</span>
+      <div class="doc-row">
+        <div class="section-copy">
+          <h2 class="section-title">From water to land</h2>
+          <p><strong>From Water to Land, From Waste to Value.</strong> Our project aims to establish a circular pathway connecting algal biomass collection, crushing, enzymatic degradation, and agricultural application.</p>
+        </div>
+        <figure class="doc-visual"><img src="assets/images/circular-economy.png" alt="Proposed circular economy model for algal biomass utilization"><figcaption>Figure 11. Proposed circular economy model for algal biomass utilization</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="doc-section" id="references">
+    <div class="container">
+      <span class="section-kicker">14 · References</span>
+      <h2 class="section-title">References</h2>
+      <ol class="references">
+        <li>Li, Q., Hu, F., Wang, M., Zhu, B., Ni, F., &amp; Yao, Z. (2020). Elucidation of degradation pattern and immobilization of a novel alginate lyase for preparation of alginate oligosaccharides. <em>International Journal of Biological Macromolecules, 146</em>, 579–587.</li>
+        <li>Han, Z. L., Chen, M., Fu, X. D., Yang, M., Hrmova, M., Zhao, Y. H., &amp; Mou, H. J. (2021). Potassium alginate oligosaccharides alter gut microbiota, and have potential to prevent the development of hypertension and heart failure in spontaneously hypertensive rats. <em>International Journal of Molecular Sciences, 22</em>(18), 9823.</li>
+        <li>Terakado, S. et al. (2012). Sodium alginate oligosaccharides attenuate hypertension and associated kidney damage in Dahl salt-sensitive rats fed a high-salt diet. <em>Clinical and Experimental Hypertension, 34</em>(2), 99–106.</li>
+        <li>Shukla, R. et al. (2016). Process development for the production of bioethanol from waste algal biomass of <em>Gracilaria verrucosa</em>. <em>Bioresource Technology, 220</em>, 584–589.</li>
+        <li>Del Río, P. G. et al. (2020). Recent trends on seaweed fractionation for liquid biofuels production. <em>Bioresource Technology, 299</em>, 122613.</li>
+        <li>Inoue, A., Mashino, C., Kodama, T., &amp; Ojima, T. (2011). Protoplast preparation from <em>Laminaria japonica</em> with recombinant alginate lyase and cellulase. <em>Marine Biotechnology, 13</em>(2), 256–263.</li>
+        <li>Deniaud-Bouët, E. et al. (2017). A review about brown algal cell walls and fucose-containing sulfated polysaccharides: Cell wall context, biomedical properties and key research challenges. <em>Carbohydrate Polymers, 175</em>, 395–408.</li>
+        <li>Li, S., Xu, L., Hua, H., Ren, C., &amp; Lin, Z. (2007). A set of UV-inducible autolytic vectors for high throughput screening. <em>Journal of Biotechnology, 127</em>(4), 647–652.</li>
+        <li>Dong, C., Cui, S., Ren, J., Gong, G., Zha, J., &amp; Wu, X. (2024). Engineering of bacteria towards programmed autolysis: why, how, and when? <em>Microbial Cell Factories, 23</em>(1), 293.</li>
+      </ol>
+    </div>
+  </section>
+</div>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div><a class="brand" href="index.html" style="color:#fff"><img src="assets/images/leaf-mark.svg" alt=""><span>AlgaVita</span></a>
+        <p style="max-width:390px;margin-top:14px">From algal bloom to fertile field.</p></div>
+      <div><h3>Explore</h3><div class="footer-links"><a href="description.html">Description</a><a href="hardware.html">Hardware</a><a href="results.html">Results</a></div></div>
+      <div><h3>Project status</h3><p>Brown seaweed biomass processing has been experimentally evaluated. AOS yield, final fertilizer formulation, crop efficacy, and complete biosafety validation remain under development.</p></div>
+    </div>
+    <div class="footer-bottom"><span>© AlgaVita · Innovation project</span><span>Research status and design concepts are identified throughout.</span></div>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
